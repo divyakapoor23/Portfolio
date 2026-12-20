@@ -7,7 +7,7 @@ function Contact() {
       <div className='contact-links'>
         <a href="mailto:divyakapoords@gmail.com"> Email </a>
         <a href="https://github.com/divyakapoor23" target="_blank" rel="noopener noreferrer"> GitHub </a>
-        <a href="https://linkedin.com/in/your-linkedin" target="_blank" rel="noopener noreferrer"> LinkedIn 
+        <a href="https://www.linkedin.com/in/d-kapoor/" target="_blank" rel="noopener noreferrer"> LinkedIn 
         </a>
         <a href="https://www.tiktok.com/@thebookishanalyst?_r=1&_t=ZT-97vwXljS8di" target="_blank" rel="noopener noreferrer"> TikTok </a>
 
