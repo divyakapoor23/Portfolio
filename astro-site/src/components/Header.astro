@@ -5,8 +5,13 @@
 
     <nav class="flex gap-6 text-base font-medium text-sand"> 
         <a href="/about">About</a>
-        <a href="/projects">Projects</a>
-        <a href="/case-studies">Case Studies</a>
+        <div class="relative group"> 
+            <button>My Work</button>
+            <div class="absolute top-full left-0 flex-col gap-2 p-4 rounded-md bg-forest-deep whitespace-nowrap hidden group-hover:flex group-focus-within:flex">
+                <a href="/projects">Projects</a>
+                <a href="/case-studies">Case Studies</a>
+            </div>
+        </div>
         <a href="/blogs">Blogs</a>
         <a href="/contact">Contact</a>
 
